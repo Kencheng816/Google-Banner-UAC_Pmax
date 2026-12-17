@@ -1,0 +1,616 @@
+TAP version 13
+# Subtest: actual workbook extracted cells: 36 groups, 144 sizes, 104 products, four empty slots
+ok 1 - actual workbook extracted cells: 36 groups, 144 sizes, 104 products, four empty slots
+  ---
+  duration_ms: 1.5966
+  type: 'test'
+  ...
+# Subtest: source filenames 14 unique; generated export paths 144 unique
+ok 2 - source filenames 14 unique; generated export paths 144 unique
+  ---
+  duration_ms: 0.3611
+  type: 'test'
+  ...
+# Subtest: strict filename classification and max grade, manual override
+ok 3 - strict filename classification and max grade, manual override
+  ---
+  duration_ms: 1.3225
+  type: 'test'
+  ...
+# Subtest: strict match does not guess from folders or similar names
+ok 4 - strict match does not guess from folders or similar names
+  ---
+  duration_ms: 0.3096
+  type: 'test'
+  ...
+# Subtest: date policy no date by default, explicit note content required
+ok 5 - date policy no date by default, explicit note content required
+  ---
+  duration_ms: 0.6561
+  type: 'test'
+  ...
+# Subtest: 1200x1200 曝品 group: bounded, deterministic, left→right by place, middle product behind, overlap within 5% of area
+ok 6 - 1200x1200 曝品 group: bounded, deterministic, left→right by place, middle product behind, overlap within 5% of area
+  ---
+  duration_ms: 19.7821
+  type: 'test'
+  ...
+# Subtest: 1200x1200 曝品 group fills the box measured from the reference banners (height or width, whichever binds)
+ok 7 - 1200x1200 曝品 group fills the box measured from the reference banners (height or width, whichever binds)
+  ---
+  duration_ms: 10.3404
+  type: 'test'
+  ...
+# Subtest: 1200x1200 曝品: large > medium > small in one group; back product is scaled by perspective; aspect kept
+ok 8 - 1200x1200 曝品: large > medium > small in one group; back product is scaled by perspective; aspect kept
+  ---
+  duration_ms: 0.6986
+  type: 'test'
+  ...
+# Subtest: 1200x1200 曝品: an oversized or rotated product is shrunk to fit, never cropped
+ok 9 - 1200x1200 曝品: an oversized or rotated product is shrunk to fit, never cropped
+  ---
+  duration_ms: 1.758
+  type: 'test'
+  ...
+# Subtest: 1200x1200 manual locks preserved and impossible position rejected
+ok 10 - 1200x1200 manual locks preserved and impossible position rejected
+  ---
+  duration_ms: 2.3656
+  type: 'test'
+  ...
+# Subtest: 1200x1200 scale 1→0.8→1 no drift; two products stand side by side on the same ground; place decides the order
+ok 11 - 1200x1200 scale 1→0.8→1 no drift; two products stand side by side on the same ground; place decides the order
+  ---
+  duration_ms: 1.5089
+  type: 'test'
+  ...
+# Subtest: 1200x628 曝品 group: bounded, deterministic, left→right by place, middle product behind, overlap within 5% of area
+ok 12 - 1200x628 曝品 group: bounded, deterministic, left→right by place, middle product behind, overlap within 5% of area
+  ---
+  duration_ms: 0.9875
+  type: 'test'
+  ...
+# Subtest: 1200x628 曝品 group fills the box measured from the reference banners (height or width, whichever binds)
+ok 13 - 1200x628 曝品 group fills the box measured from the reference banners (height or width, whichever binds)
+  ---
+  duration_ms: 5.055
+  type: 'test'
+  ...
+# Subtest: 1200x628 曝品: large > medium > small in one group; back product is scaled by perspective; aspect kept
+ok 14 - 1200x628 曝品: large > medium > small in one group; back product is scaled by perspective; aspect kept
+  ---
+  duration_ms: 0.9558
+  type: 'test'
+  ...
+# Subtest: 1200x628 曝品: an oversized or rotated product is shrunk to fit, never cropped
+ok 15 - 1200x628 曝品: an oversized or rotated product is shrunk to fit, never cropped
+  ---
+  duration_ms: 1.7199
+  type: 'test'
+  ...
+# Subtest: 1200x628 manual locks preserved and impossible position rejected
+ok 16 - 1200x628 manual locks preserved and impossible position rejected
+  ---
+  duration_ms: 1.7424
+  type: 'test'
+  ...
+# Subtest: 1200x628 scale 1→0.8→1 no drift; two products stand side by side on the same ground; place decides the order
+ok 17 - 1200x628 scale 1→0.8→1 no drift; two products stand side by side on the same ground; place decides the order
+  ---
+  duration_ms: 1.2854
+  type: 'test'
+  ...
+# Subtest: 960x1200 曝品 group: bounded, deterministic, left→right by place, middle product behind, overlap within 5% of area
+ok 18 - 960x1200 曝品 group: bounded, deterministic, left→right by place, middle product behind, overlap within 5% of area
+  ---
+  duration_ms: 1.3921
+  type: 'test'
+  ...
+# Subtest: 960x1200 曝品 group fills the box measured from the reference banners (height or width, whichever binds)
+ok 19 - 960x1200 曝品 group fills the box measured from the reference banners (height or width, whichever binds)
+  ---
+  duration_ms: 3.9993
+  type: 'test'
+  ...
+# Subtest: 960x1200 曝品: large > medium > small in one group; back product is scaled by perspective; aspect kept
+ok 20 - 960x1200 曝品: large > medium > small in one group; back product is scaled by perspective; aspect kept
+  ---
+  duration_ms: 0.4794
+  type: 'test'
+  ...
+# Subtest: 960x1200 曝品: an oversized or rotated product is shrunk to fit, never cropped
+ok 21 - 960x1200 曝品: an oversized or rotated product is shrunk to fit, never cropped
+  ---
+  duration_ms: 0.9963
+  type: 'test'
+  ...
+# Subtest: 960x1200 manual locks preserved and impossible position rejected
+ok 22 - 960x1200 manual locks preserved and impossible position rejected
+  ---
+  duration_ms: 1.7522
+  type: 'test'
+  ...
+# Subtest: 960x1200 scale 1→0.8→1 no drift; two products stand side by side on the same ground; place decides the order
+ok 23 - 960x1200 scale 1→0.8→1 no drift; two products stand side by side on the same ground; place decides the order
+  ---
+  duration_ms: 1.3981
+  type: 'test'
+  ...
+# Subtest: text-only template bypasses geometry
+ok 24 - text-only template bypasses geometry
+  ---
+  duration_ms: 0.229
+  type: 'test'
+  ...
+# Subtest: project and variant isolation; reimport keeps a changed product image but flags it
+ok 25 - project and variant isolation; reimport keeps a changed product image but flags it
+  ---
+  duration_ms: 6.7598
+  type: 'test'
+  ...
+# Subtest: ZIP reader actual XLSX and checksums
+ok 26 - ZIP reader actual XLSX and checksums
+  ---
+  duration_ms: 39.1964
+  type: 'test'
+  ...
+# Subtest: ZIP roundtrip, Unicode, CRC and unsafe paths
+ok 27 - ZIP roundtrip, Unicode, CRC and unsafe paths
+  ---
+  duration_ms: 1.1793
+  type: 'test'
+  ...
+# Subtest: catalog: all source hashes verify, 66 backgrounds, 22 classes, 4 LOGO, no product images
+ok 28 - catalog: all source hashes verify, 66 backgrounds, 22 classes, 4 LOGO, no product images
+  ---
+  duration_ms: 1527.703
+  type: 'test'
+  ...
+# Subtest: 18 actual Health asset dimensions, six groups × three templates (geometry only; not official bindings)
+ok 29 - 18 actual Health asset dimensions, six groups × three templates (geometry only; not official bindings)
+  ---
+  duration_ms: 16.1576
+  type: 'test'
+  ...
+# Subtest: all input backgrounds match templates, no unexpected source layers
+ok 30 - all input backgrounds match templates, no unexpected source layers
+  ---
+  duration_ms: 0.152
+  type: 'test'
+  ...
+# Subtest: no work order is embedded; catalog and all four templates exactly match original
+ok 31 - no work order is embedded; catalog and all four templates exactly match original
+  ---
+  duration_ms: 25.5068
+  type: 'test'
+  ...
+# Subtest: all 70 built-in asset references use byte-identical offline payloads; no stale payloads remain
+ok 32 - all 70 built-in asset references use byte-identical offline payloads; no stale payloads remain
+  ---
+  duration_ms: 2085.9831
+  type: 'test'
+  ...
+# Subtest: classic entry, no runtime module imports; asset transport avoids fetch and all scripts present
+ok 33 - classic entry, no runtime module imports; asset transport avoids fetch and all scripts present
+  ---
+  duration_ms: 36.693
+  type: 'test'
+  ...
+# Subtest: lazy script transport, concurrent requests, original hash and missing/corrupt rejection (simulated DOM)
+ok 34 - lazy script transport, concurrent requests, original hash and missing/corrupt rejection (simulated DOM)
+  ---
+  duration_ms: 41.991
+  type: 'test'
+  ...
+# Subtest: volatile storage preserves revision and refuses stale commits without claiming disk persistence
+ok 35 - volatile storage preserves revision and refuses stale commits without claiming disk persistence
+  ---
+  duration_ms: 0.5575
+  type: 'test'
+  ...
+# Subtest: packaged fallback fonts are the three original TTFs, byte-identical and hash-verified
+ok 36 - packaged fallback fonts are the three original TTFs, byte-identical and hash-verified
+  ---
+  duration_ms: 838.6881
+  type: 'test'
+  ...
+# Subtest: tutorial demo images: three small payloads, byte-identical, under 300 KB in total, not in the asset catalog
+ok 37 - tutorial demo images: three small payloads, byte-identical, under 300 KB in total, not in the asset catalog
+  ---
+  duration_ms: 37.0805
+  type: 'test'
+  ...
+# Subtest: tutorial demo work order: one small payload, byte-identical, and its product names pair with the demo images
+ok 38 - tutorial demo work order: one small payload, byte-identical, and its product names pair with the demo images
+  ---
+  duration_ms: 12.0516
+  type: 'test'
+  ...
+# Subtest: HBN designer anchors are exact and unseen hues valid
+ok 39 - HBN designer anchors are exact and unseen hues valid
+  ---
+  duration_ms: 2.4111
+  type: 'test'
+  ...
+# Subtest: 25/40/60 length presets and direction convention
+ok 40 - 25/40/60 length presets and direction convention
+  ---
+  duration_ms: 1.7385
+  type: 'test'
+  ...
+# Subtest: PMAX center converts to HBN bottom baseline without changing image dimensions
+ok 41 - PMAX center converts to HBN bottom baseline without changing image dimensions
+  ---
+  duration_ms: 0.2327
+  type: 'test'
+  ...
+# Subtest: legacy manual shadows preserve values; every product has a shadow by default, cast to the upper right
+ok 42 - legacy manual shadows preserve values; every product has a shadow by default, cast to the upper right
+  ---
+  duration_ms: 0.2876
+  type: 'test'
+  ...
+# Subtest: solver preserves shadow locks, identity and original aspect; grades still filename-derived upstream
+ok 43 - solver preserves shadow locks, identity and original aspect; grades still filename-derived upstream
+  ---
+  duration_ms: 19.6783
+  type: 'test'
+  ...
+# Subtest: protection uses independent text overrides and hides unused date
+ok 44 - protection uses independent text overrides and hides unused date
+  ---
+  duration_ms: 13.0781
+  type: 'test'
+  ...
+# Subtest: shadow UI has direction controls, three presets, manual color and legacy card mode
+ok 45 - shadow UI has direction controls, three presets, manual color and legacy card mode
+  ---
+  duration_ms: 0.7655
+  type: 'test'
+  ...
+# Subtest: drawn shadow: hand-set and legacy settings are kept; untouched ones follow the current default
+ok 46 - drawn shadow: hand-set and legacy settings are kept; untouched ones follow the current default
+  ---
+  duration_ms: 0.3017
+  type: 'test'
+  ...
+# Subtest: background majority wins; all distinct use square; case normalized
+ok 47 - background majority wins; all distinct use square; case normalized
+  ---
+  duration_ms: 1.5569
+  type: 'test'
+  ...
+# Subtest: corner mode excludes transparent and ignores isolated edge pixels
+ok 48 - corner mode excludes transparent and ignores isolated edge pixels
+  ---
+  duration_ms: 0.3483
+  type: 'test'
+  ...
+# Subtest: text-only and product sizes share category main, with canonical preview fallback
+ok 49 - text-only and product sizes share category main, with canonical preview fallback
+  ---
+  duration_ms: 1.135
+  type: 'test'
+  ...
+# Subtest: remote URL source exact and three font records verified after hash cache
+ok 50 - remote URL source exact and three font records verified after hash cache
+  ---
+  duration_ms: 11.2033
+  type: 'test'
+  ...
+# Subtest: remote failure rejects full set, HTML response not accepted
+ok 51 - remote failure rejects full set, HTML response not accepted
+  ---
+  duration_ms: 0.9211
+  type: 'test'
+  ...
+# Subtest: remote timeout aborts outstanding font requests
+ok 52 - remote timeout aborts outstanding font requests
+  ---
+  duration_ms: 10.4057
+  type: 'test'
+  ...
+# Subtest: directory drop reads every batch and preserves relative paths
+ok 53 - directory drop reads every batch and preserves relative paths
+  ---
+  duration_ms: 0.9556
+  type: 'test'
+  ...
+# Subtest: directory drop rejects unreadable entry instead of silently losing files
+ok 54 - directory drop rejects unreadable entry instead of silently losing files
+  ---
+  duration_ms: 0.4315
+  type: 'test'
+  ...
+# Subtest: 22 background categories come from the catalog
+ok 55 - 22 background categories come from the catalog
+  ---
+  duration_ms: 2.5518
+  type: 'test'
+  ...
+# Subtest: scan finds work-order sheets by header and skips summary sheets
+ok 56 - scan finds work-order sheets by header and skips summary sheets
+  ---
+  duration_ms: 1.6963
+  type: 'test'
+  ...
+# Subtest: group count is not fixed: 1, 3 and 9 groups parse; sheet names are free
+ok 57 - group count is not fixed: 1, 3 and 9 groups parse; sheet names are free
+  ---
+  duration_ms: 1.6076
+  type: 'test'
+  ...
+# Subtest: keyword match: example from the brief, longest name wins, whole tokens only
+ok 58 - keyword match: example from the brief, longest name wins, whole tokens only
+  ---
+  duration_ms: 1.166
+  type: 'test'
+  ...
+# Subtest: no match stays unmatched for the user to pick; auto map never reuses a category
+ok 59 - no match stays unmatched for the user to pick; auto map never reuses a category
+  ---
+  duration_ms: 0.528
+  type: 'test'
+  ...
+# Subtest: shipped workbook auto-maps to the six FMCG folders and equals the legacy result
+ok 60 - shipped workbook auto-maps to the six FMCG folders and equals the legacy result
+  ---
+  duration_ms: 2.9945
+  type: 'test'
+  ...
+# Subtest: mapping is validated: skipped sheets dropped, duplicates and bad rows rejected
+ok 61 - mapping is validated: skipped sheets dropped, duplicates and bad rows rejected
+  ---
+  duration_ms: 0.8505
+  type: 'test'
+  ...
+# Subtest: catalog ships no product images: only backgrounds and LOGO
+ok 62 - catalog ships no product images: only backgrounds and LOGO
+  ---
+  duration_ms: 0.2229
+  type: 'test'
+  ...
+# Subtest: usage lists every product that uses an asset
+ok 63 - usage lists every product that uses an asset
+  ---
+  duration_ms: 2.4801
+  type: 'test'
+  ...
+# Subtest: deleting an in-use asset unbinds only its products, keeps transforms, leaves source untouched
+ok 64 - deleting an in-use asset unbinds only its products, keeps transforms, leaves source untouched
+  ---
+  duration_ms: 2.823
+  type: 'test'
+  ...
+# Subtest: save view keeps only used uploads
+ok 65 - save view keeps only used uploads
+  ---
+  duration_ms: 2.6618
+  type: 'test'
+  ...
+# Subtest: old bindings to removed built-in images: adopted when bytes exist, unbound otherwise
+ok 66 - old bindings to removed built-in images: adopted when bytes exist, unbound otherwise
+  ---
+  duration_ms: 2.573
+  type: 'test'
+  ...
+# Subtest: folder hint narrows to an uploaded sub-folder of that name, else shows all
+ok 67 - folder hint narrows to an uploaded sub-folder of that name, else shows all
+  ---
+  duration_ms: 1.4102
+  type: 'test'
+  ...
+# Subtest: revised work order: only changed products are flagged; everything else is kept
+ok 68 - revised work order: only changed products are flagged; everything else is kept
+  ---
+  duration_ms: 5.9183
+  type: 'test'
+  ...
+# Subtest: work order copy wins over a tool edit when the work order changed; a product without image is not flagged
+ok 69 - work order copy wins over a tool edit when the work order changed; a product without image is not flagged
+  ---
+  duration_ms: 4.7068
+  type: 'test'
+  ...
+# Subtest: re-importing the same work order changes nothing; orphan returns to normal when the group comes back
+ok 70 - re-importing the same work order changes nothing; orphan returns to normal when the group comes back
+  ---
+  duration_ms: 11.5483
+  type: 'test'
+  ...
+# Subtest: manual groups: M-numbering never collides, survive re-import, duplicate carries images and layout
+ok 71 - manual groups: M-numbering never collides, survive re-import, duplicate carries images and layout
+  ---
+  duration_ms: 7.5374
+  type: 'test'
+  ...
+# Subtest: manual slots, delete group and acknowledge
+ok 72 - manual slots, delete group and acknowledge
+  ---
+  duration_ms: 18.5773
+  type: 'test'
+  ...
+# Subtest: a group inserted in the middle: later groups keep images and layout under their new numbers
+ok 73 - a group inserted in the middle: later groups keep images and layout under their new numbers
+  ---
+  duration_ms: 4.6671
+  type: 'test'
+  ...
+# Subtest: a group deleted in the middle: followers move up, the deleted one is kept as an orphan with an M-number
+ok 74 - a group deleted in the middle: followers move up, the deleted one is kept as an orphan with an M-number
+  ---
+  duration_ms: 4.5613
+  type: 'test'
+  ...
+# Subtest: copy length counts characters without spaces; over-limit only warns
+ok 75 - copy length counts characters without spaces; over-limit only warns
+  ---
+  duration_ms: 0.9417
+  type: 'test'
+  ...
+# Subtest: apply across sizes: shadow of one product, LOGO, layer + rotation; position and size untouched
+ok 76 - apply across sizes: shadow of one product, LOGO, layer + rotation; position and size untouched
+  ---
+  duration_ms: 4.4771
+  type: 'test'
+  ...
+# Subtest: white backdrop is detected; cut-outs, coloured backdrops and full-bleed photos are not
+ok 77 - white backdrop is detected; cut-outs, coloured backdrops and full-bleed photos are not
+  ---
+  duration_ms: 1.3448
+  type: 'test'
+  ...
+# Subtest: cut-out removes only the backdrop connected to the border, keeps enclosed white, reports tight bounds
+ok 78 - cut-out removes only the backdrop connected to the border, keeps enclosed white, reports tight bounds
+  ---
+  duration_ms: 0.8205
+  type: 'test'
+  ...
+# Subtest: light halo pixels next to the removed backdrop are faded; a pale but coloured product is kept
+ok 79 - light halo pixels next to the removed backdrop are faded; a pale but coloured product is kept
+  ---
+  duration_ms: 1.1588
+  type: 'test'
+  ...
+# Subtest: setting or restoring a cut-out resets untouched shadows only for products that use the image
+ok 80 - setting or restoring a cut-out resets untouched shadows only for products that use the image
+  ---
+  duration_ms: 3.4567
+  type: 'test'
+  ...
+# Subtest: swap place: the two products trade standing places and return to automatic positions; sizes kept
+ok 81 - swap place: the two products trade standing places and return to automatic positions; sizes kept
+  ---
+  duration_ms: 6.4166
+  type: 'test'
+  ...
+# Subtest: grade from the card: manual + confirmed, size override released; null returns to automatic
+ok 82 - grade from the card: manual + confirmed, size override released; null returns to automatic
+  ---
+  duration_ms: 4.0375
+  type: 'test'
+  ...
+# Subtest: bind a new image: place and position stay, size and untouched shadow follow the new image, review flag cleared
+ok 83 - bind a new image: place and position stay, size and untouched shadow follow the new image, review flag cleared
+  ---
+  duration_ms: 2.785
+  type: 'test'
+  ...
+# Subtest: scene light/length/style apply to every product in the three sizes; mixed values read as null
+ok 84 - scene light/length/style apply to every product in the three sizes; mixed values read as null
+  ---
+  duration_ms: 3.7058
+  type: 'test'
+  ...
+# Subtest: reset layout drops position/size/rotation overrides but keeps hand-set shadows
+ok 85 - reset layout drops position/size/rotation overrides but keeps hand-set shadows
+  ---
+  duration_ms: 1.5501
+  type: 'test'
+  ...
+# Subtest: name score: how much of the file name appears in the product title
+ok 86 - name score: how much of the file name appears in the product title
+  ---
+  duration_ms: 0.5113
+  type: 'test'
+  ...
+# Subtest: suggestions: real Health A/B names pair correctly inside the hinted folder; nothing is bound
+ok 87 - suggestions: real Health A/B names pair correctly inside the hinted folder; nothing is bound
+  ---
+  duration_ms: 2.2911
+  type: 'test'
+  ...
+# Subtest: suggestions: unrelated names in a matching-size folder are paired by elimination and marked low; otherwise left open
+ok 88 - suggestions: unrelated names in a matching-size folder are paired by elimination and marked low; otherwise left open
+  ---
+  duration_ms: 2.4292
+  type: 'test'
+  ...
+# Subtest: bindMany / confirmGrades / setCopies apply the confirmed choices in one state
+ok 89 - bindMany / confirmGrades / setCopies apply the confirmed choices in one state
+  ---
+  duration_ms: 3.0513
+  type: 'test'
+  ...
+# Subtest: every background category has a complete palette; new projects start with all 22 confirmed
+ok 90 - every background category has a complete palette; new projects start with all 22 confirmed
+  ---
+  duration_ms: 1.1747
+  type: 'test'
+  ...
+# Subtest: older projects receive missing categories; colours the user set are never overwritten
+ok 91 - older projects receive missing categories; colours the user set are never overwritten
+  ---
+  duration_ms: 0.2781
+  type: 'test'
+  ...
+# Subtest: draw order follows the ground line automatically; a hand-set order wins once any product is stepped
+ok 92 - draw order follows the ground line automatically; a hand-set order wins once any product is stepped
+  ---
+  duration_ms: 0.478
+  type: 'test'
+  ...
+# Subtest: solver output is drawn back to front by distance in every size
+ok 93 - solver output is drawn back to front by distance in every size
+  ---
+  duration_ms: 7.1296
+  type: 'test'
+  ...
+# Subtest: linking carries relative position, the same proportional size change and rotation; each size stays inside its own P
+ok 94 - linking carries relative position, the same proportional size change and rotation; each size stays inside its own P
+  ---
+  duration_ms: 2.9004
+  type: 'test'
+  ...
+# Subtest: overlap share is measured on the outlines: boxes vs. shapes with empty corners
+ok 95 - overlap share is measured on the outlines: boxes vs. shapes with empty corners
+  ---
+  duration_ms: 2.2954
+  type: 'test'
+  ...
+# Subtest: group layout keeps every pair within 5%, and round products end up closer (and larger) than boxes
+ok 96 - group layout keeps every pair within 5%, and round products end up closer (and larger) than boxes
+  ---
+  duration_ms: 11.5513
+  type: 'test'
+  ...
+# Subtest: 相片框 default: un-cut-out photos in people categories only; product.frame overrides either way
+ok 97 - 相片框 default: un-cut-out photos in people categories only; product.frame overrides either way
+  ---
+  duration_ms: 0.2721
+  type: 'test'
+  ...
+# Subtest: framed photos are tilted by default, count as full rectangles for the 5% rule, and the toggle releases a hand-set angle
+ok 98 - framed photos are tilted by default, count as full rectangles for the 5% rule, and the toggle releases a hand-set angle
+  ---
+  duration_ms: 4.0094
+  type: 'test'
+  ...
+# Subtest: keep-clear zones: LOGO and copy boxes grown by 10 px; date only when shown; overrides respected
+ok 99 - keep-clear zones: LOGO and copy boxes grown by 10 px; date only when shown; overrides respected
+  ---
+  duration_ms: 0.3504
+  type: 'test'
+  ...
+# Subtest: automatic layout never touches a zone: only the product under the LOGO is lowered, the others keep their size
+ok 100 - automatic layout never touches a zone: only the product under the LOGO is lowered, the others keep their size
+  ---
+  duration_ms: 11.0009
+  type: 'test'
+  ...
+# Subtest: profile.backLift (tutorial demo only) raises the back product; without it the layout is unchanged
+ok 101 - profile.backLift (tutorial demo only) raises the back product; without it the layout is unchanged
+  ---
+  duration_ms: 19.6353
+  type: 'test'
+  ...
+1..101
+# tests 101
+# suites 0
+# pass 101
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 3286.7083

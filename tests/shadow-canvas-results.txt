@@ -1,0 +1,311 @@
+[
+  {
+    "name": "HBN original vs adapted 1200×360 pixel parity",
+    "ok": true,
+    "details": {
+      "count": 12619,
+      "soft": 12619,
+      "x": 599.5032886916555,
+      "y": 243.04104921150645
+    }
+  },
+  {
+    "name": "original alpha/source pixels unchanged",
+    "ok": true,
+    "details": {}
+  },
+  {
+    "name": "1200x1200 protected mask 25",
+    "ok": true,
+    "details": {}
+  },
+  {
+    "name": "1200x1200 protected mask 40",
+    "ok": true,
+    "details": {}
+  },
+  {
+    "name": "1200x1200 protected mask 60",
+    "ok": true,
+    "details": {}
+  },
+  {
+    "name": "1200x1200 cast length increases and forward soft alpha",
+    "ok": true,
+    "details": [
+      {
+        "count": 5755,
+        "soft": 5755,
+        "x": 599.5072111207645,
+        "y": 666.4769765421373
+      },
+      {
+        "count": 8079,
+        "soft": 8079,
+        "x": 599.5051367743532,
+        "y": 680.4546354746875
+      },
+      {
+        "count": 11083,
+        "soft": 11083,
+        "x": 599.503744473518,
+        "y": 695.5318054678336
+      }
+    ]
+  },
+  {
+    "name": "1200x1200 directional projection",
+    "ok": true,
+    "details": {
+      "left": {
+        "count": 4172,
+        "soft": 4172,
+        "x": 571.784276126558,
+        "y": 651.5599232981783
+      },
+      "right": {
+        "count": 4173,
+        "soft": 4173,
+        "x": 627.2154325425354,
+        "y": 651.5564342199856
+      }
+    }
+  },
+  {
+    "name": "1200x1200 background anchor orange",
+    "ok": true,
+    "details": "#A03009"
+  },
+  {
+    "name": "1200x1200 background anchor red and cache invalidation",
+    "ok": true,
+    "details": "#65000E"
+  },
+  {
+    "name": "1200x628 protected mask 25",
+    "ok": true,
+    "details": {}
+  },
+  {
+    "name": "1200x628 protected mask 40",
+    "ok": true,
+    "details": {}
+  },
+  {
+    "name": "1200x628 protected mask 60",
+    "ok": true,
+    "details": {}
+  },
+  {
+    "name": "1200x628 cast length increases and forward soft alpha",
+    "ok": true,
+    "details": [
+      {
+        "count": 5762,
+        "soft": 5762,
+        "x": 599.5,
+        "y": 346.2516487330788
+      },
+      {
+        "count": 8072,
+        "soft": 8072,
+        "x": 599.5,
+        "y": 360.17616451932605
+      },
+      {
+        "count": 11110,
+        "soft": 11110,
+        "x": 599.5,
+        "y": 375.1645364536454
+      }
+    ]
+  },
+  {
+    "name": "1200x628 directional projection",
+    "ok": true,
+    "details": {
+      "left": {
+        "count": 4189,
+        "soft": 4189,
+        "x": 571.5829553592743,
+        "y": 331.3535449988064
+      },
+      "right": {
+        "count": 4189,
+        "soft": 4189,
+        "x": 627.4170446407257,
+        "y": 331.3535449988064
+      }
+    }
+  },
+  {
+    "name": "1200x628 background anchor orange",
+    "ok": true,
+    "details": "#A03009"
+  },
+  {
+    "name": "1200x628 background anchor red and cache invalidation",
+    "ok": true,
+    "details": "#65000E"
+  },
+  {
+    "name": "960x1200 protected mask 25",
+    "ok": true,
+    "details": {}
+  },
+  {
+    "name": "960x1200 protected mask 40",
+    "ok": true,
+    "details": {}
+  },
+  {
+    "name": "960x1200 protected mask 60",
+    "ok": true,
+    "details": {}
+  },
+  {
+    "name": "960x1200 cast length increases and forward soft alpha",
+    "ok": true,
+    "details": [
+      {
+        "count": 5755,
+        "soft": 5755,
+        "x": 479.50721112076457,
+        "y": 666.4769765421373
+      },
+      {
+        "count": 8079,
+        "soft": 8079,
+        "x": 479.5051367743533,
+        "y": 680.4546354746875
+      },
+      {
+        "count": 11083,
+        "soft": 11083,
+        "x": 479.503744473518,
+        "y": 695.5318054678336
+      }
+    ]
+  },
+  {
+    "name": "960x1200 directional projection",
+    "ok": true,
+    "details": {
+      "left": {
+        "count": 4172,
+        "soft": 4172,
+        "x": 451.784276126558,
+        "y": 651.5599232981783
+      },
+      "right": {
+        "count": 4173,
+        "soft": 4173,
+        "x": 507.2154325425353,
+        "y": 651.5564342199856
+      }
+    }
+  },
+  {
+    "name": "960x1200 background anchor orange",
+    "ok": true,
+    "details": "#A03009"
+  },
+  {
+    "name": "960x1200 background anchor red and cache invalidation",
+    "ok": true,
+    "details": "#65000E"
+  },
+  {
+    "name": "1200x1200 actual fixture geometry",
+    "ok": true,
+    "details": null
+  },
+  {
+    "name": "1200x1200 full renderer with HBN fixtures",
+    "ok": true,
+    "details": [
+      {
+        "hard": false,
+        "text": "fixture-0 智慧陰影超出 P_範圍（商品仍須在 P 內）"
+      },
+      {
+        "hard": false,
+        "text": "fixture-2 智慧陰影超出 P_範圍（商品仍須在 P 內）"
+      }
+    ]
+  },
+  {
+    "name": "1200x1200 JPG output <200000 bytes",
+    "ok": true,
+    "details": 172153
+  },
+  {
+    "name": "1200x628 actual fixture geometry",
+    "ok": true,
+    "details": null
+  },
+  {
+    "name": "1200x628 full renderer with HBN fixtures",
+    "ok": true,
+    "details": [
+      {
+        "hard": false,
+        "text": "fixture-0 智慧陰影超出 P_範圍（商品仍須在 P 內）"
+      }
+    ]
+  },
+  {
+    "name": "1200x628 JPG output <200000 bytes",
+    "ok": true,
+    "details": 96022
+  },
+  {
+    "name": "960x1200 actual fixture geometry",
+    "ok": true,
+    "details": null
+  },
+  {
+    "name": "960x1200 full renderer with HBN fixtures",
+    "ok": true,
+    "details": [
+      {
+        "hard": false,
+        "text": "fixture-0 智慧陰影超出 P_範圍（商品仍須在 P 內）"
+      }
+    ]
+  },
+  {
+    "name": "960x1200 JPG output <200000 bytes",
+    "ok": true,
+    "details": 149327
+  },
+  {
+    "name": "600x400 actual fixture geometry",
+    "ok": true,
+    "details": null
+  },
+  {
+    "name": "600x400 full renderer with HBN fixtures",
+    "ok": true,
+    "details": []
+  },
+  {
+    "name": "600x400 actual sampled Health fill",
+    "ok": true,
+    "details": {
+      "color": "#ffd659",
+      "samples": {
+        "1200x1200": "#ffd659",
+        "1200x628": "#ffd659",
+        "960x1200": "#ffd659"
+      },
+      "policy": "一致"
+    }
+  },
+  {
+    "name": "600x400 JPG output <200000 bytes",
+    "ok": true,
+    "details": 30346
+  }
+]
+36 real Canvas checks passed.

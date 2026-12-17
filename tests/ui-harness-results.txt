@@ -1,0 +1,3 @@
+INIT: 暫存模式（請先備份） · 工作區已就緒 · Rev 0 []
+v3.2 DOM: combined workbook/folder import, path retention, single revision, existing binding preservation, sampled Health color, font HTTP failure fallback.
+DOM harness passed: workbook counts, navigation search/collapse, manual matching, HBN panel, length preset, cross-size isolation, undo/redo, visible canvas.

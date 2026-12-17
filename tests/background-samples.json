@@ -1,0 +1,222 @@
+[
+  {
+    "category": "EL/3C",
+    "samples": {
+      "1200x1200": "#C7D2DF",
+      "1200x628": "#C7D2DF",
+      "960x1200": "#C7D2DF"
+    },
+    "color": "#C7D2DF",
+    "policy": "一致"
+  },
+  {
+    "category": "EL/Game",
+    "samples": {
+      "1200x1200": "#081857",
+      "1200x628": "#081857",
+      "960x1200": "#081857"
+    },
+    "color": "#081857",
+    "policy": "一致"
+  },
+  {
+    "category": "EL/HE",
+    "samples": {
+      "1200x1200": "#CCC6C9",
+      "1200x628": "#CCC6C9",
+      "960x1200": "#CCC6C9"
+    },
+    "color": "#CCC6C9",
+    "policy": "一致"
+  },
+  {
+    "category": "EL/M&G",
+    "samples": {
+      "1200x1200": "#C1D7F2",
+      "1200x628": "#D2E5F8",
+      "960x1200": "#C1D7F2"
+    },
+    "color": "#C1D7F2",
+    "policy": "多數決"
+  },
+  {
+    "category": "FMCG/1_F&B",
+    "samples": {
+      "1200x1200": "#FFB156",
+      "1200x628": "#FFB156",
+      "960x1200": "#FFB156"
+    },
+    "color": "#FFB156",
+    "policy": "一致"
+  },
+  {
+    "category": "FMCG/2_Baby & Kids",
+    "samples": {
+      "1200x1200": "#FDB9B5",
+      "1200x628": "#FEB8B5",
+      "960x1200": "#FDB9B5"
+    },
+    "color": "#FDB9B5",
+    "policy": "多數決"
+  },
+  {
+    "category": "FMCG/3_TKB",
+    "samples": {
+      "1200x1200": "#F9C1B6",
+      "1200x628": "#F9C1B6",
+      "960x1200": "#F9BFB4"
+    },
+    "color": "#F9C1B6",
+    "policy": "多數決"
+  },
+  {
+    "category": "FMCG/4_Beauty",
+    "samples": {
+      "1200x1200": "#BAE6EE",
+      "1200x628": "#BAE6EE",
+      "960x1200": "#BAE6EE"
+    },
+    "color": "#BAE6EE",
+    "policy": "一致"
+  },
+  {
+    "category": "FMCG/5_Health",
+    "samples": {
+      "1200x1200": "#FFD659",
+      "1200x628": "#FFD659",
+      "960x1200": "#FFD659"
+    },
+    "color": "#FFD659",
+    "policy": "一致"
+  },
+  {
+    "category": "FMCG/6_Pets",
+    "samples": {
+      "1200x1200": "#93D186",
+      "1200x628": "#93D186",
+      "960x1200": "#93D186"
+    },
+    "color": "#93D186",
+    "policy": "一致"
+  },
+  {
+    "category": "Fashion/Accessories",
+    "samples": {
+      "1200x1200": "#F2DC8D",
+      "1200x628": "#F2DC8D",
+      "960x1200": "#F2DC8D"
+    },
+    "color": "#F2DC8D",
+    "policy": "一致"
+  },
+  {
+    "category": "Fashion/Bags",
+    "samples": {
+      "1200x1200": "#FFC6A6",
+      "1200x628": "#FFC6A6",
+      "960x1200": "#FFC6A6"
+    },
+    "color": "#FFC6A6",
+    "policy": "一致"
+  },
+  {
+    "category": "Fashion/Men's Apparel",
+    "samples": {
+      "1200x1200": "#1898F6",
+      "1200x628": "#157EE7",
+      "960x1200": "#1898F6"
+    },
+    "color": "#1898F6",
+    "policy": "多數決"
+  },
+  {
+    "category": "Fashion/Shoes",
+    "samples": {
+      "1200x1200": "#EFDAC3",
+      "1200x628": "#EFDAC3",
+      "960x1200": "#EFDAC3"
+    },
+    "color": "#EFDAC3",
+    "policy": "一致"
+  },
+  {
+    "category": "Fashion/Watches",
+    "samples": {
+      "1200x1200": "#AABDD5",
+      "1200x628": "#AABDD5",
+      "960x1200": "#AABDD5"
+    },
+    "color": "#AABDD5",
+    "policy": "一致"
+  },
+  {
+    "category": "Fashion/Women's Apparel",
+    "samples": {
+      "1200x1200": "#FFB7AA",
+      "1200x628": "#FFC8BF",
+      "960x1200": "#FFC5C2"
+    },
+    "color": "#FFB7AA",
+    "policy": "方形優先"
+  },
+  {
+    "category": "Lifestyle/Books & Magazine",
+    "samples": {
+      "1200x1200": "#FFF6EF",
+      "1200x628": "#FFF6EF",
+      "960x1200": "#FFF6EF"
+    },
+    "color": "#FFF6EF",
+    "policy": "一致"
+  },
+  {
+    "category": "Lifestyle/H&L",
+    "samples": {
+      "1200x1200": "#A1A1A1",
+      "1200x628": "#A1A1A1",
+      "960x1200": "#A1A1A1"
+    },
+    "color": "#A1A1A1",
+    "policy": "一致"
+  },
+  {
+    "category": "Lifestyle/H&L_Stationery",
+    "samples": {
+      "1200x1200": "#BEAF9C",
+      "1200x628": "#C6B69F",
+      "960x1200": "#BEAF9C"
+    },
+    "color": "#BEAF9C",
+    "policy": "多數決"
+  },
+  {
+    "category": "Lifestyle/Life & Entertainment",
+    "samples": {
+      "1200x1200": "#BEAF9C",
+      "1200x628": "#C6B69F",
+      "960x1200": "#BEAF9C"
+    },
+    "color": "#BEAF9C",
+    "policy": "多數決"
+  },
+  {
+    "category": "Lifestyle/Motors",
+    "samples": {
+      "1200x1200": "#6D8BA8",
+      "1200x628": "#6D8BA8",
+      "960x1200": "#6D8BA8"
+    },
+    "color": "#6D8BA8",
+    "policy": "一致"
+  },
+  {
+    "category": "Lifestyle/Sports & Outdoors",
+    "samples": {
+      "1200x1200": "#445BB6",
+      "1200x628": "#445BB6",
+      "960x1200": "#445BB6"
+    },
+    "color": "#445BB6",
+    "policy": "一致"
+  }
+]

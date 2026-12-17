@@ -1,0 +1,11 @@
+{
+  "original_copies_byte_identical": 149,
+  "catalog_hashes_verified": 144,
+  "raster_decodes": 140,
+  "background_dimensions_verified": 66,
+  "health_geometry_cases": 18,
+  "original_zip_entries_read": 256,
+  "font_source_hashes_verified": 3,
+  "http_routes": "pass",
+  "browser_e2e": "blocked: ERR_BLOCKED_BY_ADMINISTRATOR"
+}

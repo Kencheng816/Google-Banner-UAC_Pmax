@@ -1,0 +1,422 @@
+[
+  {
+    "path": "assets/EL/3C/PMAX_1200x1200/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "cbbbdc5f7ad4ca7824b6040a67dc21007fd0d6dba8d215bb32ce5def09d55d45",
+    "bytes": 634654
+  },
+  {
+    "path": "assets/EL/3C/PMAX_1200x628/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "18c10ba64cff4167f7f1f07f681250cda8145c255db4035749610b09f3bf391e",
+    "bytes": 240405
+  },
+  {
+    "path": "assets/EL/3C/PMAX_960x1200/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "3f42b8f0db853644ff4476c5ecd987b9047c5e87adacd3364c798fb89a3f4ebe",
+    "bytes": 448638
+  },
+  {
+    "path": "assets/EL/Game/PMAX_1200x1200/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "869fe3139291e56a91e13986315980f689ce5724d7b6eee0a8abd5025645c0fa",
+    "bytes": 461840
+  },
+  {
+    "path": "assets/EL/Game/PMAX_1200x628/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "d4dc90dff95d968dea33c1bbc49676cc74c0c92c4beb3cd682b3534e3a3bf4ed",
+    "bytes": 237169
+  },
+  {
+    "path": "assets/EL/Game/PMAX_960x1200/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "a9a534c9314a23fd18bbb972ee60804f7291ba94799e52ccf995f5b9ceca889e",
+    "bytes": 404181
+  },
+  {
+    "path": "assets/EL/HE/PMAX_1200x1200/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "4a486f528f0985a372dbb1d68591c45e8f3e8b5e32848954588e55d4d77bb385",
+    "bytes": 939353
+  },
+  {
+    "path": "assets/EL/HE/PMAX_1200x628/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "285cbbc5e386bb3d93419d58a9d292b6dd15e6bfe93cae940d5786f942266fc7",
+    "bytes": 485315
+  },
+  {
+    "path": "assets/EL/HE/PMAX_960x1200/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "b2f5572a4cade2ad8ca17c57f027642342d78ccd91c496749c62ea980384139e",
+    "bytes": 825056
+  },
+  {
+    "path": "assets/EL/M&G/PMAX_1200x1200/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "5d9ab15c3d59de397d291bfe44206563a4a561d2fb610cfa658471b1363f8874",
+    "bytes": 375366
+  },
+  {
+    "path": "assets/EL/M&G/PMAX_1200x628/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "a0d2884006b6a994aafd18a7f5fbaed2c4b9b3e87fb30e62ea539e51ad663763",
+    "bytes": 228487
+  },
+  {
+    "path": "assets/EL/M&G/PMAX_960x1200/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "0974646d83c94e7d70c610508081c28969d54471bbad42f289376c7accd977eb",
+    "bytes": 326741
+  },
+  {
+    "path": "assets/Fashion/Accessories/PMAX_1200x1200/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "45bc2b5c2921df41bf2ce5145f276684ea534f16784b5685a845d9313c1d28b2",
+    "bytes": 156709
+  },
+  {
+    "path": "assets/Fashion/Accessories/PMAX_1200x628/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "3afee16e841ada0570ee551bc19f958c9eb9ef895a9ea0ef8d235981d098dc9e",
+    "bytes": 94562
+  },
+  {
+    "path": "assets/Fashion/Accessories/PMAX_960x1200/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "31dd487b909134f883b6ed2d607d7a36bf4e0fb683be16254229c0ed09d64ed3",
+    "bytes": 110850
+  },
+  {
+    "path": "assets/Fashion/Bags/PMAX_1200x1200/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "797de04f0c758726bddd69e7d2109d04fac2896c9da4232f62e404d9e38deaaf",
+    "bytes": 226384
+  },
+  {
+    "path": "assets/Fashion/Bags/PMAX_1200x628/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "8292ddd64fd4dce2fd4e9162f66aed979d10700ce7515379175abe26524c2a7c",
+    "bytes": 197387
+  },
+  {
+    "path": "assets/Fashion/Bags/PMAX_960x1200/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "ab21d46e0ae0f0389198a9007989afcd87cf554567cea6c1aec87664450540a3",
+    "bytes": 343925
+  },
+  {
+    "path": "assets/Fashion/Men's Apparel/PMAX_1200x1200/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "14a2f05cfa83b68f8eca64d382faabcca63e6c30e7dea51cb90f19b7ee94ca99",
+    "bytes": 242764
+  },
+  {
+    "path": "assets/Fashion/Men's Apparel/PMAX_1200x628/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "571c7b279c1aa6c7a905c6be4565f502c004931601008e2cb8606faed87a9c6a",
+    "bytes": 113491
+  },
+  {
+    "path": "assets/Fashion/Men's Apparel/PMAX_960x1200/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "7e53488a3314eafcfb90e980d427fafb98098dd9962fffbf2533396e8d02bcbe",
+    "bytes": 199170
+  },
+  {
+    "path": "assets/Fashion/Shoes/PMAX_1200x1200/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "198a6414b559b7166423e35f455385b776477c1e1b5044f80c0a6747a0c16746",
+    "bytes": 375621
+  },
+  {
+    "path": "assets/Fashion/Shoes/PMAX_1200x628/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "b72442d0a5e9080b8f3aa0378a207fd0b9a7354dfcb052bd1af87fe422e62076",
+    "bytes": 226829
+  },
+  {
+    "path": "assets/Fashion/Shoes/PMAX_960x1200/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "021f30079e1ebf8c3d38918216837fac6098c2016a65e1aab1ba06f7579bf328",
+    "bytes": 342738
+  },
+  {
+    "path": "assets/Fashion/Watches/PMAX_1200x1200/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "070842c95ef39a52fec72cbf64c97165aca5696a446b21bba528a3aba0f26896",
+    "bytes": 558050
+  },
+  {
+    "path": "assets/Fashion/Watches/PMAX_1200x628/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "423b9e464b58a4e791c52a1687e07ec115101391194487f825c1dd361ba168db",
+    "bytes": 249014
+  },
+  {
+    "path": "assets/Fashion/Watches/PMAX_960x1200/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "d70197752d6b3162c7436e6effd57678147ca3c4d0e515e26f909fad231ac1fa",
+    "bytes": 423822
+  },
+  {
+    "path": "assets/Fashion/Women's Apparel/PMAX_1200x1200/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "d0b30c308f5d48d84466a34bd2bad2c16a1087d429f27abd7437a439a46d2657",
+    "bytes": 178595
+  },
+  {
+    "path": "assets/Fashion/Women's Apparel/PMAX_1200x628/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "611a9d6bd91d71f05399c501f0ebb44dfa3809bc704c0dbeb725968455b0e067",
+    "bytes": 99924
+  },
+  {
+    "path": "assets/Fashion/Women's Apparel/PMAX_960x1200/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "f62d225315a581b18314987fa254a8b86b7d51d5435fa99504b3bbe249e7e105",
+    "bytes": 143576
+  },
+  {
+    "path": "assets/FMCG/1_F&B/PMAX_1200x1200/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "d58bac34506be1b8148eed6a57dde9f6b8a33767e4d4a4d81830b52a34e1ff11",
+    "bytes": 1802398
+  },
+  {
+    "path": "assets/FMCG/1_F&B/PMAX_1200x628/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "7b1d0c0dec4c906f5f0cd750506d6f5027a32c4442ca15e32d39d2ea28ad7b53",
+    "bytes": 879274
+  },
+  {
+    "path": "assets/FMCG/1_F&B/PMAX_960x1200/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "e888151656dca7b82fc48783fb30b639926cb9e0f7e99901b0083d8d5a8d826a",
+    "bytes": 1679342
+  },
+  {
+    "path": "assets/FMCG/2_Baby & Kids/PMAX_1200x1200/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "800462baeaa2871ef5dbf96824641a7f1fc409bd60c7d6c5c90c5260fdb1b887",
+    "bytes": 104344
+  },
+  {
+    "path": "assets/FMCG/2_Baby & Kids/PMAX_1200x628/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "d00f1d32eb6021e7dd6169f96a79def2a88221722f9d373db833e6313fabd532",
+    "bytes": 63466
+  },
+  {
+    "path": "assets/FMCG/2_Baby & Kids/PMAX_960x1200/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "6a76ba81aae9fff87f03fc4abcce5b75531ec3d0a1f7ecb6119545b82372192d",
+    "bytes": 82341
+  },
+  {
+    "path": "assets/FMCG/3_TKB/PMAX_1200x1200/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "ccd4d5cdd3145d2dc485b1fa6203ed79510e2e7154e1dc59c66f205bd4022165",
+    "bytes": 341305
+  },
+  {
+    "path": "assets/FMCG/3_TKB/PMAX_1200x628/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "52e3de2f804391ff8fcacb40c4838d62cf04da832cc3d2235d0debb6ed5f271b",
+    "bytes": 164844
+  },
+  {
+    "path": "assets/FMCG/3_TKB/PMAX_960x1200/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "86995fdf257ad71cc01061f6e6d2505010993b7e1ae5fabc235db50436b64ad9",
+    "bytes": 286451
+  },
+  {
+    "path": "assets/FMCG/4_Beauty/PMAX_1200x1200/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "91b7b04ee61545cb65ff187c16e4221c6c0dfebedccb2a495cca8b53cf9333cb",
+    "bytes": 273984
+  },
+  {
+    "path": "assets/FMCG/4_Beauty/PMAX_1200x628/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "04242a43def0632138fd54b5534c99562b122ca52150523545aab0eddbd49d53",
+    "bytes": 139713
+  },
+  {
+    "path": "assets/FMCG/4_Beauty/PMAX_960x1200/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "d0a5fe9c8123be448acf0118d90665f0fc6573ec1f04c10d8d11f67b08fad257",
+    "bytes": 218538
+  },
+  {
+    "path": "assets/FMCG/5_Health/PMAX_1200x1200/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "abe3f3297d3b4c95d5689f6bc5e0b7da61ee978f41ec0dd7bd0c667f8a675844",
+    "bytes": 559931
+  },
+  {
+    "path": "assets/FMCG/5_Health/PMAX_1200x628/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "6eb47072f0d6e13025e74dc56b448b7c38707851a00744170e2c2df2513597af",
+    "bytes": 288883
+  },
+  {
+    "path": "assets/FMCG/5_Health/PMAX_960x1200/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "bc286fbe146401160589ed53e3ad6129ca02cebb4a9b5cc9885053676f91b1a9",
+    "bytes": 471214
+  },
+  {
+    "path": "assets/FMCG/6_Pets/PMAX_1200x1200/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "931fe18bbee535fc7821804756513accaa0819558a7a514f03bc77cdda881e57",
+    "bytes": 285698
+  },
+  {
+    "path": "assets/FMCG/6_Pets/PMAX_1200x628/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "e4ab22c12dc2bf684daa229c37366757310244a79922b15114a93dffcb766cd0",
+    "bytes": 213008
+  },
+  {
+    "path": "assets/FMCG/6_Pets/PMAX_960x1200/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "ded596b0753c87345f3cfa93e7e98cf357d6df7b50a2361664b36c1d4d38599b",
+    "bytes": 235116
+  },
+  {
+    "path": "assets/Lifestyle/Books & Magazine/PMAX_1200x1200/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "c242de85872e09b3e689b5e02de07f12bd3c65e307cc877f06cd245731a67a89",
+    "bytes": 415340
+  },
+  {
+    "path": "assets/Lifestyle/Books & Magazine/PMAX_1200x628/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "a1af9e48987b8114abecae800b01c223b2125d9097fa4eb2018f72d80b18ff83",
+    "bytes": 173569
+  },
+  {
+    "path": "assets/Lifestyle/Books & Magazine/PMAX_960x1200/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "7e7a4a2b372ed8e27696289efff27ff59e16c32dd1a4abd9cae4b10ab8eb4df9",
+    "bytes": 296184
+  },
+  {
+    "path": "assets/Lifestyle/H&L/PMAX_1200x1200/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "35720f23151b8eca590079c409cfcf740fa784fd6ecababc5658a01dfe757edf",
+    "bytes": 243720
+  },
+  {
+    "path": "assets/Lifestyle/H&L/PMAX_1200x628/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "da60d3457b4ab9ce0565abfba3c24e858b80bbe58ca757c732f360cd7423b396",
+    "bytes": 151081
+  },
+  {
+    "path": "assets/Lifestyle/H&L/PMAX_960x1200/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "69e94dd50fc0404be6c2f9c38f3b3c657fba97d0b52b562cf802953490c114e5",
+    "bytes": 187496
+  },
+  {
+    "path": "assets/Lifestyle/H&L_Stationery/PMAX_1200x1200/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "6eb3b724344bca12b227b9196530e8917dc948db28d76bbef10e1ba1423d6e1e",
+    "bytes": 833332
+  },
+  {
+    "path": "assets/Lifestyle/H&L_Stationery/PMAX_1200x628/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "f9e70b6b481ce621ad075958da74bebfa916acc67cfe15871ef0ac9c0f672486",
+    "bytes": 300126
+  },
+  {
+    "path": "assets/Lifestyle/H&L_Stationery/PMAX_960x1200/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "932a2069fd10ea3ffac41ba01a9ea4b3b464bf15b2a55de13d55dac6b1b2eb5b",
+    "bytes": 764741
+  },
+  {
+    "path": "assets/Lifestyle/Life & Entertainment/PMAX_1200x1200/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "6eb3b724344bca12b227b9196530e8917dc948db28d76bbef10e1ba1423d6e1e",
+    "bytes": 833332
+  },
+  {
+    "path": "assets/Lifestyle/Life & Entertainment/PMAX_1200x628/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "f9e70b6b481ce621ad075958da74bebfa916acc67cfe15871ef0ac9c0f672486",
+    "bytes": 300126
+  },
+  {
+    "path": "assets/Lifestyle/Life & Entertainment/PMAX_960x1200/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "932a2069fd10ea3ffac41ba01a9ea4b3b464bf15b2a55de13d55dac6b1b2eb5b",
+    "bytes": 764741
+  },
+  {
+    "path": "assets/Lifestyle/Motors/PMAX_1200x1200/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "8d6ab627b7d58a000a2edac6b2e71edee23909512d55d7ff0736197d63fb1f31",
+    "bytes": 1070622
+  },
+  {
+    "path": "assets/Lifestyle/Motors/PMAX_1200x628/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "029087c8e3a507daee8e7fdf696a73a68feec5e98a60cc6819b42be0c6a6153e",
+    "bytes": 454268
+  },
+  {
+    "path": "assets/Lifestyle/Motors/PMAX_960x1200/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "2de6cd0af6f1679722625ae88ebbe04b489f48e21b8d37c5a5cb8b9be9c50f4d",
+    "bytes": 777875
+  },
+  {
+    "path": "assets/Lifestyle/Sports & Outdoors/PMAX_1200x1200/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "b9fc3f43b34721e9af6239f8275e883565d0bfb8aadfa960586d405e2b22ee9d",
+    "bytes": 1099525
+  },
+  {
+    "path": "assets/Lifestyle/Sports & Outdoors/PMAX_1200x628/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "29cefd4e5f559e1d5c2602234a87deffa37430e22b45c3bb6bc04c176e50a82f",
+    "bytes": 487359
+  },
+  {
+    "path": "assets/Lifestyle/Sports & Outdoors/PMAX_960x1200/KV_BG.png",
+    "name": "KV_BG.png",
+    "hash": "e4ad97aac555b201aca3e1c7be71b17863be76596a0c9518e85ab8d313dc8359",
+    "bytes": 908366
+  },
+  {
+    "path": "assets/共用素材/蝦皮購物_LOGO_橫式_橘.svg",
+    "name": "蝦皮購物_LOGO_橫式_橘.svg",
+    "hash": "5722a4fb69eb5fa5fd416006a2d7f386c5a8ae7f85eb1864c25d2bb7dcb9e339",
+    "bytes": 6332
+  },
+  {
+    "path": "assets/共用素材/蝦皮購物_LOGO_橫式_白.svg",
+    "name": "蝦皮購物_LOGO_橫式_白.svg",
+    "hash": "a758c9dca97a8e5d350d54fb78d498125a7b3ed256b3f68099032e9cfdac7028",
+    "bytes": 6259
+  },
+  {
+    "path": "assets/共用素材/蝦皮購物_LOGO_直式_橘.svg",
+    "name": "蝦皮購物_LOGO_直式_橘.svg",
+    "hash": "f787f9069e06a8f48265691c24426b9002991956eda3a49583fe5f27407e0bca",
+    "bytes": 5797
+  },
+  {
+    "path": "assets/共用素材/蝦皮購物_LOGO_直式_白.svg",
+    "name": "蝦皮購物_LOGO_直式_白.svg",
+    "hash": "a9663e31bd0bac1cb3a1726f12e51b2f5d67f3076cb1fa19e65f267b8ef2979a",
+    "bytes": 5719
+  }
+]

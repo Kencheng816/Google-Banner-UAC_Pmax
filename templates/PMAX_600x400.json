@@ -1,0 +1,900 @@
+{
+  "templateId": "PMAX_600x400",
+  "version": "2.6.2-subtitle-frame-order",
+  "source": {
+    "type": "photoshop",
+    "psdName": "PMAX_600x400.psd"
+  },
+  "canvas": {
+    "width": 600,
+    "height": 400,
+    "unit": "px",
+    "source": "document",
+    "originX": 0,
+    "originY": 0,
+    "templateId": "PMAX_600x400"
+  },
+  "layers": {
+    "蝦皮購物_LOGO_橫式_橘": {
+      "type": "image",
+      "psdName": "蝦皮購物_LOGO_橫式_橘",
+      "x": 181,
+      "y": 48,
+      "width": 239,
+      "height": 56,
+      "centerX": 300.5,
+      "centerY": 76,
+      "rotation": 0,
+      "assetFilename": "PMAX_600x400_蝦皮購物_LOGO_橫式_橘.png"
+    },
+    "蝦皮購物_LOGO_橫式_白": {
+      "type": "image",
+      "psdName": "蝦皮購物_LOGO_橫式_白",
+      "x": 181,
+      "y": 48,
+      "width": 239,
+      "height": 56,
+      "centerX": 300.5,
+      "centerY": 76,
+      "rotation": 0,
+      "assetFilename": "PMAX_600x400_蝦皮購物_LOGO_橫式_白.png"
+    },
+    "文案": {
+      "type": "text",
+      "psdName": "文案",
+      "x": 83,
+      "y": 124,
+      "width": 430,
+      "height": 225,
+      "centerX": 298,
+      "centerY": 236.5,
+      "rotation": 0,
+      "text": "文字文字\r文字文字",
+      "fontSizePt": 110,
+      "fontSizePx": 110,
+      "fontSizePtRaw": 110,
+      "fontFamily": "ShopeeNotoSans Content",
+      "fontStyle": "Bold",
+      "fontWeight": "700",
+      "italic": false,
+      "align": "center",
+      "color": "#366093",
+      "lineHeight": 120,
+      "letterSpacing": 0,
+      "textTransform": {
+        "scaleX": 1,
+        "scaleY": 1
+      },
+      "textStyleRanges": [
+        {
+          "from": 0,
+          "to": 10,
+          "fontSizePx": 110,
+          "fontSizePtRaw": 110,
+          "fontFamily": "ShopeeNotoSans Content",
+          "fontWeight": "700",
+          "fontStyleName": "Bold",
+          "fontPostScriptName": "ShopeeNotoSanscontent-Bold",
+          "color": "#366093",
+          "lineHeight": 120,
+          "letterSpacing": 0
+        },
+        {
+          "from": 0,
+          "to": 10,
+          "fontSizePx": 110,
+          "fontSizePtRaw": 110,
+          "fontFamily": "ShopeeNotoSans Content",
+          "fontWeight": "700",
+          "fontStyleName": "Bold",
+          "fontPostScriptName": "ShopeeNotoSanscontent-Bold",
+          "color": "#366093",
+          "lineHeight": 120,
+          "letterSpacing": 0
+        }
+      ],
+      "dominantStyleSource": "textStyleRange-dominant"
+    },
+    "BG_COLOR": {
+      "type": "shape",
+      "psdName": "BG_COLOR",
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 400,
+      "centerX": 300,
+      "centerY": 200,
+      "rotation": 0,
+      "fill": "#C7D2DF",
+      "shape": {
+        "kind": "rectangle",
+        "fill": "#C7D2DF",
+        "fillEnabled": true,
+        "stroke": {
+          "enabled": false,
+          "width": 1,
+          "color": "#000000",
+          "opacity": 100,
+          "raw": {
+            "_obj": "strokeStyle",
+            "strokeStyleVersion": 2,
+            "strokeEnabled": false,
+            "fillEnabled": true,
+            "strokeStyleLineWidth": {
+              "_unit": "pixelsUnit",
+              "_value": 1
+            },
+            "strokeStyleLineDashOffset": {
+              "_unit": "pointsUnit",
+              "_value": 0
+            },
+            "strokeStyleMiterLimit": 100,
+            "strokeStyleLineCapType": {
+              "_enum": "strokeStyleLineCapType",
+              "_value": "strokeStyleButtCap"
+            },
+            "strokeStyleLineJoinType": {
+              "_enum": "strokeStyleLineJoinType",
+              "_value": "strokeStyleMiterJoin"
+            },
+            "strokeStyleLineAlignment": {
+              "_enum": "strokeStyleLineAlignment",
+              "_value": "strokeStyleAlignCenter"
+            },
+            "strokeStyleScaleLock": false,
+            "strokeStyleStrokeAdjust": false,
+            "strokeStyleLineDashSet": [],
+            "strokeStyleBlendMode": {
+              "_enum": "blendMode",
+              "_value": "normal"
+            },
+            "strokeStyleOpacity": {
+              "_unit": "percentUnit",
+              "_value": 100
+            },
+            "strokeStyleContent": {
+              "_obj": "solidColorLayer",
+              "color": {
+                "_obj": "RGBColor",
+                "red": 0,
+                "grain": 0,
+                "blue": 0
+              }
+            },
+            "strokeStyleResolution": 72
+          }
+        },
+        "cornerRadius": 0,
+        "cornerRadii": null,
+        "pathBounds": {
+          "x": 0,
+          "y": 0,
+          "width": 600,
+          "height": 400,
+          "centerX": 300,
+          "centerY": 200
+        },
+        "geometry": {
+          "kind": "rectangle",
+          "originType": 1,
+          "bbox": {
+            "x": -0.0012562866678642592,
+            "y": 0,
+            "width": 600.0025125733357,
+            "height": 400.0114638963821,
+            "centerX": 300,
+            "centerY": 200.00573194819106
+          },
+          "corners": [
+            {
+              "x": -0.001,
+              "y": 0
+            },
+            {
+              "x": 600.001,
+              "y": 0
+            },
+            {
+              "x": 600.001,
+              "y": 400.011
+            },
+            {
+              "x": -0.001,
+              "y": 400.011
+            }
+          ],
+          "rotation": 0,
+          "unrotatedBox": {
+            "x": -0.001,
+            "y": 0,
+            "width": 600.002,
+            "height": 400.011,
+            "centerX": 300,
+            "centerY": 200.006
+          },
+          "polygonSides": null,
+          "maxOuterCornerRadius": null,
+          "transform": {
+            "xx": 0.460478,
+            "xy": 0,
+            "yx": 0,
+            "yy": 0.313981,
+            "tx": 25.325,
+            "ty": 15.385,
+            "rotationDeg": 0,
+            "scaleX": 0.460478,
+            "scaleY": 0.313981,
+            "raw": {
+              "_obj": "transform",
+              "xx": 0.46047775331798596,
+              "xy": 0,
+              "yx": 0,
+              "yy": 0.3139807408919797,
+              "tx": 25.325020145821362,
+              "ty": 15.385056303707005
+            }
+          },
+          "source": "keyOriginType"
+        },
+        "vectorPath": [
+          {
+            "anchor": {
+              "x": 0,
+              "y": 0
+            },
+            "leftDirection": null,
+            "rightDirection": null,
+            "smooth": false,
+            "raw": {
+              "_obj": "classFloatRect",
+              "top": 0,
+              "left": 0,
+              "bottom": 400,
+              "right": 600
+            },
+            "sourcePath": "pathBounds.pathBounds"
+          },
+          {
+            "anchor": {
+              "x": -0.001,
+              "y": 0
+            },
+            "leftDirection": null,
+            "rightDirection": null,
+            "smooth": false,
+            "raw": {
+              "_obj": "unitRect",
+              "unitValueQuadVersion": 1,
+              "top": {
+                "_unit": "pixelsUnit",
+                "_value": 0
+              },
+              "left": {
+                "_unit": "pixelsUnit",
+                "_value": -0.0012562866678642592
+              },
+              "bottom": {
+                "_unit": "pixelsUnit",
+                "_value": 400.0114638963821
+              },
+              "right": {
+                "_unit": "pixelsUnit",
+                "_value": 600.0012562866679
+              }
+            },
+            "sourcePath": "keyOriginType[0].keyOriginShapeBBox"
+          },
+          {
+            "anchor": {
+              "x": 600.001,
+              "y": 0
+            },
+            "leftDirection": null,
+            "rightDirection": null,
+            "smooth": false,
+            "raw": {
+              "_obj": "paint",
+              "horizontal": 600.0012562866679,
+              "vertical": 0
+            },
+            "sourcePath": "keyOriginType[0].keyOriginBoxCorners.rectangleCornerB"
+          },
+          {
+            "anchor": {
+              "x": 600.001,
+              "y": 400.011
+            },
+            "leftDirection": null,
+            "rightDirection": null,
+            "smooth": false,
+            "raw": {
+              "_obj": "paint",
+              "horizontal": 600.0012562866679,
+              "vertical": 400.0114638963821
+            },
+            "sourcePath": "keyOriginType[0].keyOriginBoxCorners.rectangleCornerC"
+          },
+          {
+            "anchor": {
+              "x": -0.001,
+              "y": 400.011
+            },
+            "leftDirection": null,
+            "rightDirection": null,
+            "smooth": false,
+            "raw": {
+              "_obj": "paint",
+              "horizontal": -0.0012562866678642592,
+              "vertical": 400.0114638963821
+            },
+            "sourcePath": "keyOriginType[0].keyOriginBoxCorners.rectangleCornerD"
+          }
+        ],
+        "vectorMask": null,
+        "vectorDiscovery": {
+          "candidateCount": 5,
+          "candidatePaths": [
+            "pathBounds",
+            "pathBounds.pathBounds",
+            "keyOriginType",
+            "keyOriginType.0.keyOriginType",
+            "keyOriginType.0.keyOriginBoxCorners"
+          ],
+          "bezierPointCount": 5,
+          "bezierPoints": [
+            {
+              "anchor": {
+                "x": 0,
+                "y": 0
+              },
+              "leftDirection": null,
+              "rightDirection": null,
+              "smooth": false,
+              "raw": {
+                "_obj": "classFloatRect",
+                "top": 0,
+                "left": 0,
+                "bottom": 400,
+                "right": 600
+              },
+              "sourcePath": "pathBounds.pathBounds"
+            },
+            {
+              "anchor": {
+                "x": -0.001,
+                "y": 0
+              },
+              "leftDirection": null,
+              "rightDirection": null,
+              "smooth": false,
+              "raw": {
+                "_obj": "unitRect",
+                "unitValueQuadVersion": 1,
+                "top": {
+                  "_unit": "pixelsUnit",
+                  "_value": 0
+                },
+                "left": {
+                  "_unit": "pixelsUnit",
+                  "_value": -0.0012562866678642592
+                },
+                "bottom": {
+                  "_unit": "pixelsUnit",
+                  "_value": 400.0114638963821
+                },
+                "right": {
+                  "_unit": "pixelsUnit",
+                  "_value": 600.0012562866679
+                }
+              },
+              "sourcePath": "keyOriginType[0].keyOriginShapeBBox"
+            },
+            {
+              "anchor": {
+                "x": 600.001,
+                "y": 0
+              },
+              "leftDirection": null,
+              "rightDirection": null,
+              "smooth": false,
+              "raw": {
+                "_obj": "paint",
+                "horizontal": 600.0012562866679,
+                "vertical": 0
+              },
+              "sourcePath": "keyOriginType[0].keyOriginBoxCorners.rectangleCornerB"
+            },
+            {
+              "anchor": {
+                "x": 600.001,
+                "y": 400.011
+              },
+              "leftDirection": null,
+              "rightDirection": null,
+              "smooth": false,
+              "raw": {
+                "_obj": "paint",
+                "horizontal": 600.0012562866679,
+                "vertical": 400.0114638963821
+              },
+              "sourcePath": "keyOriginType[0].keyOriginBoxCorners.rectangleCornerC"
+            },
+            {
+              "anchor": {
+                "x": -0.001,
+                "y": 400.011
+              },
+              "leftDirection": null,
+              "rightDirection": null,
+              "smooth": false,
+              "raw": {
+                "_obj": "paint",
+                "horizontal": -0.0012562866678642592,
+                "vertical": 400.0114638963821
+              },
+              "sourcePath": "keyOriginType[0].keyOriginBoxCorners.rectangleCornerD"
+            }
+          ],
+          "rawCandidates": [
+            {
+              "key": "pathBounds",
+              "path": "pathBounds",
+              "value": {
+                "_obj": "rectangle",
+                "pathBounds": {
+                  "_obj": "classFloatRect",
+                  "top": 0,
+                  "left": 0,
+                  "bottom": 400,
+                  "right": 600
+                }
+              }
+            },
+            {
+              "key": "pathBounds",
+              "path": "pathBounds.pathBounds",
+              "value": {
+                "_obj": "classFloatRect",
+                "top": 0,
+                "left": 0,
+                "bottom": 400,
+                "right": 600
+              }
+            },
+            {
+              "key": "keyOriginType",
+              "path": "keyOriginType",
+              "value": [
+                {
+                  "keyOriginType": 1,
+                  "keyOriginResolution": 72,
+                  "keyOriginShapeBBox": {
+                    "_obj": "unitRect",
+                    "unitValueQuadVersion": 1,
+                    "top": {
+                      "_unit": "pixelsUnit",
+                      "_value": 0
+                    },
+                    "left": {
+                      "_unit": "pixelsUnit",
+                      "_value": -0.0012562866678642592
+                    },
+                    "bottom": {
+                      "_unit": "pixelsUnit",
+                      "_value": 400.0114638963821
+                    },
+                    "right": {
+                      "_unit": "pixelsUnit",
+                      "_value": 600.0012562866679
+                    }
+                  },
+                  "keyOriginBoxCorners": {
+                    "rectangleCornerA": {
+                      "_obj": "paint",
+                      "horizontal": -0.0012562866678642592,
+                      "vertical": 0
+                    },
+                    "rectangleCornerB": {
+                      "_obj": "paint",
+                      "horizontal": 600.0012562866679,
+                      "vertical": 0
+                    },
+                    "rectangleCornerC": {
+                      "_obj": "paint",
+                      "horizontal": 600.0012562866679,
+                      "vertical": 400.0114638963821
+                    },
+                    "rectangleCornerD": {
+                      "_obj": "paint",
+                      "horizontal": -0.0012562866678642592,
+                      "vertical": 400.0114638963821
+                    }
+                  },
+                  "transform": {
+                    "_obj": "transform",
+                    "xx": 0.46047775331798596,
+                    "xy": 0,
+                    "yx": 0,
+                    "yy": 0.3139807408919797,
+                    "tx": 25.325020145821362,
+                    "ty": 15.385056303707005
+                  },
+                  "keyActionMode": 0
+                }
+              ]
+            },
+            {
+              "key": "keyOriginType",
+              "path": "keyOriginType.0.keyOriginType",
+              "value": 1
+            },
+            {
+              "key": "keyOriginBoxCorners",
+              "path": "keyOriginType.0.keyOriginBoxCorners",
+              "value": {
+                "rectangleCornerA": {
+                  "_obj": "paint",
+                  "horizontal": -0.0012562866678642592,
+                  "vertical": 0
+                },
+                "rectangleCornerB": {
+                  "_obj": "paint",
+                  "horizontal": 600.0012562866679,
+                  "vertical": 0
+                },
+                "rectangleCornerC": {
+                  "_obj": "paint",
+                  "horizontal": 600.0012562866679,
+                  "vertical": 400.0114638963821
+                },
+                "rectangleCornerD": {
+                  "_obj": "paint",
+                  "horizontal": -0.0012562866678642592,
+                  "vertical": 400.0114638963821
+                }
+              }
+            }
+          ]
+        },
+        "bezierPoints": [
+          {
+            "anchor": {
+              "x": 0,
+              "y": 0
+            },
+            "leftDirection": null,
+            "rightDirection": null,
+            "smooth": false,
+            "raw": {
+              "_obj": "classFloatRect",
+              "top": 0,
+              "left": 0,
+              "bottom": 400,
+              "right": 600
+            },
+            "sourcePath": "pathBounds.pathBounds"
+          },
+          {
+            "anchor": {
+              "x": -0.001,
+              "y": 0
+            },
+            "leftDirection": null,
+            "rightDirection": null,
+            "smooth": false,
+            "raw": {
+              "_obj": "unitRect",
+              "unitValueQuadVersion": 1,
+              "top": {
+                "_unit": "pixelsUnit",
+                "_value": 0
+              },
+              "left": {
+                "_unit": "pixelsUnit",
+                "_value": -0.0012562866678642592
+              },
+              "bottom": {
+                "_unit": "pixelsUnit",
+                "_value": 400.0114638963821
+              },
+              "right": {
+                "_unit": "pixelsUnit",
+                "_value": 600.0012562866679
+              }
+            },
+            "sourcePath": "keyOriginType[0].keyOriginShapeBBox"
+          },
+          {
+            "anchor": {
+              "x": 600.001,
+              "y": 0
+            },
+            "leftDirection": null,
+            "rightDirection": null,
+            "smooth": false,
+            "raw": {
+              "_obj": "paint",
+              "horizontal": 600.0012562866679,
+              "vertical": 0
+            },
+            "sourcePath": "keyOriginType[0].keyOriginBoxCorners.rectangleCornerB"
+          },
+          {
+            "anchor": {
+              "x": 600.001,
+              "y": 400.011
+            },
+            "leftDirection": null,
+            "rightDirection": null,
+            "smooth": false,
+            "raw": {
+              "_obj": "paint",
+              "horizontal": 600.0012562866679,
+              "vertical": 400.0114638963821
+            },
+            "sourcePath": "keyOriginType[0].keyOriginBoxCorners.rectangleCornerC"
+          },
+          {
+            "anchor": {
+              "x": -0.001,
+              "y": 400.011
+            },
+            "leftDirection": null,
+            "rightDirection": null,
+            "smooth": false,
+            "raw": {
+              "_obj": "paint",
+              "horizontal": -0.0012562866678642592,
+              "vertical": 400.0114638963821
+            },
+            "sourcePath": "keyOriginType[0].keyOriginBoxCorners.rectangleCornerD"
+          }
+        ],
+        "hasVectorData": true,
+        "rawDescriptorKeys": [
+          "name",
+          "color",
+          "visible",
+          "mode",
+          "opacity",
+          "layerID",
+          "itemIndex",
+          "count",
+          "preserveTransparency",
+          "layerFXVisible",
+          "globalAngle",
+          "background",
+          "layerSection",
+          "layerLocking",
+          "group",
+          "targetChannels",
+          "visibleChannels",
+          "channelRestrictions",
+          "fillOpacity",
+          "hasUserMask",
+          "hasVectorMask",
+          "proportionalScaling",
+          "layerKind",
+          "hasFilterMask",
+          "userMaskDensity",
+          "userMaskFeather",
+          "vectorMaskDensity",
+          "vectorMaskFeather",
+          "filterMaskDensity",
+          "filterMaskFeather",
+          "adjustment",
+          "bounds",
+          "boundsNoEffects",
+          "boundsNoMask",
+          "pathBounds",
+          "useAlignedRendering",
+          "generatorSettings",
+          "AGMStrokeStyleInfo",
+          "keyOriginType",
+          "fillEnabled",
+          "animationProtection",
+          "isSyntheticFill",
+          "artboardEnabled",
+          "vectorMaskEnabled",
+          "vectorMaskEmpty",
+          "vectorMaskLinked",
+          "textWarningLevel",
+          "parentLayerID"
+        ],
+        "rawShapeDescriptor": {
+          "layerKind": 4,
+          "keyOriginType": [
+            {
+              "keyOriginType": 1,
+              "keyOriginResolution": 72,
+              "keyOriginShapeBBox": {
+                "_obj": "unitRect",
+                "unitValueQuadVersion": 1,
+                "top": {
+                  "_unit": "pixelsUnit",
+                  "_value": 0
+                },
+                "left": {
+                  "_unit": "pixelsUnit",
+                  "_value": -0.0012562866678642592
+                },
+                "bottom": {
+                  "_unit": "pixelsUnit",
+                  "_value": 400.0114638963821
+                },
+                "right": {
+                  "_unit": "pixelsUnit",
+                  "_value": 600.0012562866679
+                }
+              },
+              "keyOriginBoxCorners": {
+                "rectangleCornerA": {
+                  "_obj": "paint",
+                  "horizontal": -0.0012562866678642592,
+                  "vertical": 0
+                },
+                "rectangleCornerB": {
+                  "_obj": "paint",
+                  "horizontal": 600.0012562866679,
+                  "vertical": 0
+                },
+                "rectangleCornerC": {
+                  "_obj": "paint",
+                  "horizontal": 600.0012562866679,
+                  "vertical": 400.0114638963821
+                },
+                "rectangleCornerD": {
+                  "_obj": "paint",
+                  "horizontal": -0.0012562866678642592,
+                  "vertical": 400.0114638963821
+                }
+              },
+              "transform": {
+                "_obj": "transform",
+                "xx": 0.46047775331798596,
+                "xy": 0,
+                "yx": 0,
+                "yy": 0.3139807408919797,
+                "tx": 25.325020145821362,
+                "ty": 15.385056303707005
+              },
+              "keyActionMode": 0
+            }
+          ],
+          "adjustment": [
+            {
+              "_obj": "solidColorLayer",
+              "color": {
+                "_obj": "RGBColor",
+                "red": 199.0008544921875,
+                "grain": 209.99679565429688,
+                "blue": 223.00048828125
+              }
+            }
+          ],
+          "pathBounds": {
+            "_obj": "rectangle",
+            "pathBounds": {
+              "_obj": "classFloatRect",
+              "top": 0,
+              "left": 0,
+              "bottom": 400,
+              "right": 600
+            }
+          },
+          "vectorMaskEnabled": true,
+          "hasVectorMask": true,
+          "AGMStrokeStyleInfo": {
+            "_obj": "strokeStyle",
+            "strokeStyleVersion": 2,
+            "strokeEnabled": false,
+            "fillEnabled": true,
+            "strokeStyleLineWidth": {
+              "_unit": "pixelsUnit",
+              "_value": 1
+            },
+            "strokeStyleLineDashOffset": {
+              "_unit": "pointsUnit",
+              "_value": 0
+            },
+            "strokeStyleMiterLimit": 100,
+            "strokeStyleLineCapType": {
+              "_enum": "strokeStyleLineCapType",
+              "_value": "strokeStyleButtCap"
+            },
+            "strokeStyleLineJoinType": {
+              "_enum": "strokeStyleLineJoinType",
+              "_value": "strokeStyleMiterJoin"
+            },
+            "strokeStyleLineAlignment": {
+              "_enum": "strokeStyleLineAlignment",
+              "_value": "strokeStyleAlignCenter"
+            },
+            "strokeStyleScaleLock": false,
+            "strokeStyleStrokeAdjust": false,
+            "strokeStyleLineDashSet": [],
+            "strokeStyleBlendMode": {
+              "_enum": "blendMode",
+              "_value": "normal"
+            },
+            "strokeStyleOpacity": {
+              "_unit": "percentUnit",
+              "_value": 100
+            },
+            "strokeStyleContent": {
+              "_obj": "solidColorLayer",
+              "color": {
+                "_obj": "RGBColor",
+                "red": 0,
+                "grain": 0,
+                "blue": 0
+              }
+            },
+            "strokeStyleResolution": 72
+          },
+          "bounds": {
+            "_obj": "rectangle",
+            "top": {
+              "_unit": "pixelsUnit",
+              "_value": 0
+            },
+            "left": {
+              "_unit": "pixelsUnit",
+              "_value": 0
+            },
+            "bottom": {
+              "_unit": "pixelsUnit",
+              "_value": 400
+            },
+            "right": {
+              "_unit": "pixelsUnit",
+              "_value": 600
+            },
+            "width": {
+              "_unit": "pixelsUnit",
+              "_value": 600
+            },
+            "height": {
+              "_unit": "pixelsUnit",
+              "_value": 400
+            }
+          },
+          "boundsNoEffects": {
+            "_obj": "rectangle",
+            "top": {
+              "_unit": "pixelsUnit",
+              "_value": 0
+            },
+            "left": {
+              "_unit": "pixelsUnit",
+              "_value": 0
+            },
+            "bottom": {
+              "_unit": "pixelsUnit",
+              "_value": 400
+            },
+            "right": {
+              "_unit": "pixelsUnit",
+              "_value": 600
+            },
+            "width": {
+              "_unit": "pixelsUnit",
+              "_value": 600
+            },
+            "height": {
+              "_unit": "pixelsUnit",
+              "_value": 400
+            }
+          }
+        }
+      }
+    }
+  },
+  "generatedLayers": {},
+  "renderOrder": [
+    "BG_COLOR",
+    "文案",
+    "蝦皮購物_LOGO_橫式_白",
+    "蝦皮購物_LOGO_橫式_橘"
+  ]
+}
