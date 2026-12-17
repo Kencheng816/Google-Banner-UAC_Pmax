@@ -70,3 +70,7 @@ body.touring dialog[open]{position:fixed;inset:0;margin:auto;height:fit-content;
 .tour-chip i{width:26px;height:30px;border-radius:4px;background:#1f9d57;position:relative;flex:none}.tour-chip.xlsx i::after{content:"X";position:absolute;inset:0;display:grid;place-items:center;color:#fff;font:700 14px/1 sans-serif}
 .tour-chip.folder i{width:32px;height:24px;background:#f3b33d;border-radius:3px 5px 5px 5px;margin-top:5px}.tour-chip.folder i::before{content:"";position:absolute;left:0;top:-5px;width:14px;height:6px;background:#f3b33d;border-radius:3px 3px 0 0}
 @keyframes chipIn{from{opacity:0;scale:.7}}
+/* frosted glass behind every pop-up so the eye stays on the pop-up */
+dialog::backdrop{background:#0b0d1299;-webkit-backdrop-filter:blur(10px) saturate(1.15);backdrop-filter:blur(10px) saturate(1.15);animation:frost .18s ease-out}
+@keyframes frost{from{opacity:0}}
+@media (prefers-reduced-motion:reduce){dialog::backdrop{animation:none}}
