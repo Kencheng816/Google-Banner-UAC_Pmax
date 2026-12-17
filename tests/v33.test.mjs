@@ -310,3 +310,17 @@ test('profile.backLift (tutorial demo only) raises the back product; without it 
  assert(base.ok&&high.ok);assert.deepEqual(base.transforms,same.transforms);const foot=t=>t.y+t.h/2;
  assert(foot(high.transforms.B)<foot(base.transforms.B)-100);assert(Math.abs(foot(high.transforms.A)-foot(base.transforms.A))<1);assert(high.overlapShare<=C.CLUSTER.overlapLimit+1e-6);
 });
+test('pairing is by product name first; the hinted folder and a 去背 folder only break ties',()=>{
+ const A=(path)=>({hash:path,path,name:path.split('/').pop(),custom:true});
+ const pool=[A('素材/switch 2_主機.png'),A('素材/switch 2_手把.png'),A('素材/Insta360 X6.png'),A('素材/去背_PNG/switch 2_主機.png'),A('素材/去背_PNG/switch 2_手把.png'),A('素材/去背_PNG/Insta360 X6.png'),A('素材/Q4/C/DHC 維他命C+B2.webp'),A('素材/Q4/C/穀胱甘肽.webp'),A('素材/Q4/C/超孅飲.jpg')];
+ const c={hint:'C',products:[['A','switch 2_主機'],['B','switch 2_手把'],['C','Insta360 X6']].map(([slot,name])=>({id:slot,slot,name,binding:null}))};
+ const r=C.suggestBindings(c,pool);for(const p of c.products){const sg=r.suggestions.get(p.id);assert.equal(sg.asset.path,'素材/去背_PNG/'+p.name+'.png');assert.equal(sg.confidence,'high');}
+ /* same name inside the hinted folder wins over the 去背 copy */
+ const pool2=[...pool,A('素材/Q4/C/Insta360 X6.png')];assert.equal(C.suggestBindings(c,pool2).suggestions.get('C').asset.path,'素材/Q4/C/Insta360 X6.png');
+ /* nothing matches by name anywhere → the folder's three images are paired in order, low confidence */
+ const d={hint:'C',products:[['A','甲乙丙丁'],['B','戊己庚辛'],['C','壬癸子丑']].map(([slot,name])=>({id:slot,slot,name,binding:null}))};const rd=C.suggestBindings(d,pool);for(const p of d.products){assert(rd.suggestions.get(p.id).asset.path.startsWith('素材/Q4/C/'));assert.equal(rd.suggestions.get(p.id).confidence,'low');}
+});
+test('pairing prefers the image whose whole name equals the product name over one that is only part of it',()=>{
+ const A=(path)=>({hash:path,path,name:path.split('/').pop(),custom:true}),pool=[A('a/C/超孅飲.png'),A('z/飲后 超孅飲.png')];
+ const c={hint:'',products:[{id:'A',slot:'A',name:'飲后 超孅飲',binding:null}]};assert.equal(C.suggestBindings(c,pool).suggestions.get('A').asset.path,'z/飲后 超孅飲.png');
+});
